@@ -16,3 +16,8 @@ Demolar Google'da görünmez (robots.txt, noindex). Kök adres leadwellads.com'a
 | fixitnow | FIX IT NOW Appliances (Dubai Silicon Oasis) |
 | mah | MAH Technical Services (Al Bada', Dubai) |
 | smartfix | Smart Fix Solutions (JLT, Dubai) |
+| ab-repair | Ab Washing Machine AC and Refrigerator Repair (Al Safa, Dubai) |
+| rehan | Rehan Al Janah Technical And Cleaning Services (Wadi Al Safa 5, Dubai) |
+| amir | Amir Home Appliances Repair (Dubai Silicon Oasis) |
+| ahmad | Ahmad Appliance Washing machine Repair services (JVC, Dubai) |
+| dubai-best | Dubai best Technical Service LLC (Al Quoz, Dubai) |
