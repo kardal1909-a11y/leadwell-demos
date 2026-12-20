@@ -11,3 +11,8 @@ Demolar Google'da görünmez (robots.txt, noindex). Kök adres leadwellads.com'a
 | Klasör | Firma |
 | --- | --- |
 | homeview | Home View Technical Services L.L.C. (Dubai) |
+| al-sahrawi | Al Sahrawi Electronics (Al Qusais, Dubai) |
+| fine-repair | Fine Washing Machine & Fridge Repair (Al Taawun, Sharjah) |
+| fixitnow | FIX IT NOW Appliances (Dubai Silicon Oasis) |
+| mah | MAH Technical Services (Al Bada', Dubai) |
+| smartfix | Smart Fix Solutions (JLT, Dubai) |
